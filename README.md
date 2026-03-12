@@ -1,24 +1,36 @@
+---
+license: apache-2.0
+task_categories:
+- text-classification
+- question-answering
+- summarization
+language:
+- en
+tags:
+- math
+- science
+- reasoning
+- web
+---
 # My Instruction-Tuning Dataset
 
 --- Overview
 
 ---This dataset is a merged instruction-tuning dataset for training large language models (LLMs). It combines multiple high-quality sources, including:
 
-CodeAlpaca – programming tasks and code explanations
+HuggingFaceH4/CodeAlpaca_20K – programming tasks and code explanations
 
-GSM8K – math word problems
+meta-math/MetaMathQA – math word problems
 
-Dolly – instruction-following tasks
+databricks/databricks-dolly-15k – instruction-following tasks
 
 OASST – human-assistant conversation pairs
 
-WebGLM – web instruction tasks
+lhpku20010120/WebInstruct_Full– web instruction tasks
 
-Science QA – science questions and answers
+KonstantyM/science_qa – science questions and answers
 
-Hendrycks Math – algebra, geometry, number theory, precalculus, etc.
-
-MMLU-Indic – multiple-choice questions in Indian languages
+Alibaba-Apsara/Superior-Reasoning-SFT-gpt-oss-120b - Reasoning Abilities
 
 ---The dataset is designed for instruction tuning and instruction-following LLMs.
 
@@ -46,7 +58,6 @@ Example:
 }
 
 ---
-license: apache-2.0
 author:Atmanstr
 year:2026
 ---
