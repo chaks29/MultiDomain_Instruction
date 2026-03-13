@@ -6,6 +6,9 @@ task_categories:
 - summarization
 language:
 - en
+- ru
+- es
+- fr
 tags:
 - math
 - science
